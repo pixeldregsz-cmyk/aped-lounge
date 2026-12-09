@@ -27,6 +27,8 @@
   /* living light + cigar smoke, layered over the true photograph */
   .fireglow{position:absolute;left:35.5%;top:41%;width:15%;height:19%;z-index:2;pointer-events:none;mix-blend-mode:screen;
     background:radial-gradient(ellipse at 50% 65%,rgba(255,170,60,.55),rgba(255,110,20,.22) 55%,transparent 75%);
+    -webkit-mask-image:radial-gradient(ellipse at 50% 65%,#000 35%,transparent 68%);
+    mask-image:radial-gradient(ellipse at 50% 65%,#000 35%,transparent 68%);
     animation:flick 2.7s ease-in-out infinite alternate}
   @keyframes flick{0%{opacity:.55;transform:scale(1)}38%{opacity:.85;transform:scale(1.05)}63%{opacity:.68;transform:scale(.98)}100%{opacity:.95;transform:scale(1.07)}}
   .wisp{position:absolute;z-index:3;pointer-events:none;width:16px;height:74px;opacity:0;filter:blur(4px);
@@ -153,7 +155,11 @@
     .scene img.room-bg.d{display:none}
     .scene img.room-bg.m{display:block}
     .warmth{background:radial-gradient(ellipse at 47% 33%,rgba(255,150,50,.28),transparent 55%)}
-    .hangsign{white-space:normal;width:78%;padding:6px 10px 7px}
+    .hangsign{white-space:normal;width:86%;padding:6px 12px 7px}
+    .hangsign .t{font-size:16px;letter-spacing:2px}
+    .hangsign .s{font-size:9.5px;line-height:1.45}
+    .switch{top:20%}
+    .humidor-link{top:27%}
     #hot-fire{left:35%;top:27%;width:24%;height:14%}
     #hot-bar{left:0;top:7%;width:20%;height:20%}
     #hot-sofa{left:71%;top:35%;width:29%;height:18%}
@@ -165,7 +171,7 @@
     .fireglow{left:38%;top:27.5%;width:21%;height:12%}
     .wisp.w1{left:22.5%;top:19%}
     .wisp.w2{left:23.5%;top:19%}
-    .humidor-link{top:12.5%}
+    .humidor-link{top:27%}
     .door{width:44%}
     .door .leaf{height:215px}
     #bubble-ape{top:9%}
